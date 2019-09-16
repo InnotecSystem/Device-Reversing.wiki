@@ -1,8 +1,8 @@
 This is the second of three mini-posts where I will write about some fun discoveries
 
-- 1/3: Dissecting a ~~piñata~~Router
+- 1/3: [Dissecting a ~~piñata~~Router](https://github.com/InnotecSystem/Device-Reversing/wiki/Dissecting-a-router)
 - **2/3: Inspecting a router's firmware and reversing binaries to achieve RCE**
-- 3/3: Stored XSS via DHCP injection
+- 3/3: [Stored XSS via DHCP injection](https://github.com/InnotecSystem/Device-Reversing/wiki/XSS-Injection-via-DHCP-requests)
 
 # 0x02/0x03 : Firmware inspection and binary reversing to achieve RCE
 
