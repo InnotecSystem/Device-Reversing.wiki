@@ -151,5 +151,8 @@ And finally, the DHCP lease table is altered, and our code was successfully inje
 2. That's the point where the hostname should be stored. 
 3. That's the `</td>` issued to close that table field.
 
+---
+
+**Affected product/version:** Billion Smart Energy Router SG600R2. Firmw v3.02.rc6
 - CVE-2019-14918
 
