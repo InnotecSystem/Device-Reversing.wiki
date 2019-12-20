@@ -25,6 +25,9 @@ So let's reverse it!
 #### Reversing the login management binary
 --------
 
+- CVE-2019-14919. Affected product/version: Billion Smart Energy Router SG600R2. Firmw v3.02.rc6
+
+
 This is kinda embarrassing... Just by checking the strings at the binary, the "Login incorrect" message appears to be next to the **correct username and password**. Straight away in clear-text. Embedded into the source. Some awesome programming practices here. 
 
 Let's go step by step. Start by instructing **radare2** to analyze the binary by issuing `aaaa` to perform an in-deep analysis. 
@@ -48,6 +51,9 @@ And yup, the login works
 
 #### "Hidden" Root WebShell
 --------
+
+- CVE-2019-14920. Affected product/version: Billion Smart Energy Router SG600R2. Firmw v3.02.rc6
+
 When rains, it pours! 
 
 While checking the file system, a really eye-catching name came up: 
@@ -76,15 +82,9 @@ Also a couple of wild stored XSS appeared... One of them with a really interesti
 
 Check on the next part of this mini-writeup to find out more! 
 
-
+---
 
 If you readed the whole ~~annoying~~ post you may want to know the user/pass: 
 
 user: `hsinchu-binos2` \\\\ pass: `33659498`
 
-
-
-**Assigned CVEs:**
-- CVE-2019-14917
-- CVE-2019-14919
-- CVE-2019-14920
